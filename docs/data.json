@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T02:50:07.981336Z",
+  "updated_at": "2026-12-10T07:01:38.693109Z",
   "results": [
     {
       "ticker": "VWCE.DE",
@@ -18,15 +18,15 @@
     {
       "ticker": "SPY",
       "name": "SPY \u2013 S&P 500",
-      "price": 724.36,
+      "price": 724.75,
       "ath": 779.09,
       "ath_date": "2026-10-06",
-      "drawdown_pct": -7.02,
-      "change_1d": 0.45,
-      "change_5d": -1.99,
+      "drawdown_pct": -6.97,
+      "change_1d": 0.05,
+      "change_5d": -1.91,
       "high_52w": 779.09,
       "low_52w": 628.7847,
-      "ytd": 6.86,
+      "ytd": 6.91,
       "currency": "USD"
     },
     {
@@ -60,15 +60,15 @@
     {
       "ticker": "QQQ",
       "name": "QQQ \u2013 Nasdaq 100",
-      "price": 649.73,
+      "price": 653.69,
       "ath": 759.66,
       "ath_date": "2026-10-06",
-      "drawdown_pct": -14.47,
-      "change_1d": 0.86,
-      "change_5d": -3.03,
+      "drawdown_pct": -13.95,
+      "change_1d": 0.61,
+      "change_5d": -1.89,
       "high_52w": 759.66,
       "low_52w": 557.0867,
-      "ytd": 6.33,
+      "ytd": 6.98,
       "currency": "USD"
     }
   ],
@@ -933,6 +933,11 @@
         "date": "2026-12-09",
         "price": NaN,
         "drawdown": NaN
+      },
+      {
+        "date": "2026-12-10",
+        "price": NaN,
+        "drawdown": NaN
       }
     ],
     "SPY": [
@@ -1795,6 +1800,11 @@
         "date": "2026-12-09",
         "price": 724.36,
         "drawdown": -7.02
+      },
+      {
+        "date": "2026-12-10",
+        "price": 724.75,
+        "drawdown": -6.97
       }
     ],
     "CSPX.L": [
@@ -2650,6 +2660,11 @@
       },
       {
         "date": "2026-12-09",
+        "price": NaN,
+        "drawdown": NaN
+      },
+      {
+        "date": "2026-12-10",
         "price": NaN,
         "drawdown": NaN
       }
@@ -3514,6 +3529,11 @@
         "date": "2026-12-09",
         "price": NaN,
         "drawdown": NaN
+      },
+      {
+        "date": "2026-12-10",
+        "price": NaN,
+        "drawdown": NaN
       }
     ],
     "QQQ": [
@@ -4376,6 +4396,11 @@
         "date": "2026-12-09",
         "price": 649.73,
         "drawdown": -14.47
+      },
+      {
+        "date": "2026-12-10",
+        "price": 653.69,
+        "drawdown": -13.95
       }
     ]
   },
