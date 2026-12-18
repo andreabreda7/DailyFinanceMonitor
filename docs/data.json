@@ -1,74 +1,74 @@
 {
-  "updated_at": "2026-12-17T21:24:35.966396Z",
+  "updated_at": "2026-12-18T21:15:19.457155Z",
   "results": [
     {
       "ticker": "VWCE.DE",
       "name": "VWCE \u2013 Vanguard All-World",
-      "price": 166.46,
+      "price": 169.28,
       "ath": 173.56,
       "ath_date": "2026-10-06",
-      "drawdown_pct": -4.09,
-      "change_1d": 2.96,
-      "change_5d": 0.75,
+      "drawdown_pct": -2.47,
+      "change_1d": 1.69,
+      "change_5d": 2.59,
       "high_52w": 173.56,
       "low_52w": 140.98,
-      "ytd": 14.69,
+      "ytd": 16.63,
       "currency": "EUR"
     },
     {
       "ticker": "SPY",
       "name": "SPY \u2013 S&P 500",
-      "price": 719.05,
+      "price": 727.39,
       "ath": 779.09,
       "ath_date": "2026-10-06",
-      "drawdown_pct": -7.71,
-      "change_1d": 3.29,
-      "change_5d": 2.21,
+      "drawdown_pct": -6.64,
+      "change_1d": 1.15,
+      "change_5d": 3.13,
       "high_52w": 779.09,
       "low_52w": 628.7847,
-      "ytd": 6.07,
+      "ytd": 7.3,
       "currency": "USD"
     },
     {
       "ticker": "CSPX.L",
       "name": "CSPX \u2013 S&P 500 (LSE)",
-      "price": 774.32,
+      "price": 789.23,
       "ath": 845.93,
       "ath_date": "2026-10-06",
-      "drawdown_pct": -8.47,
-      "change_1d": 3.77,
-      "change_5d": 0.45,
+      "drawdown_pct": -6.7,
+      "change_1d": 1.93,
+      "change_5d": 2.55,
       "high_52w": 845.93,
       "low_52w": 687.67,
-      "ytd": 5.56,
+      "ytd": 7.59,
       "currency": "USD"
     },
     {
       "ticker": "IWDA.AS",
       "name": "IWDA \u2013 MSCI World",
-      "price": 127.72,
+      "price": 130.15,
       "ath": 132.26,
       "ath_date": "2026-10-12",
-      "drawdown_pct": -3.43,
-      "change_1d": 2.97,
-      "change_5d": 0.54,
+      "drawdown_pct": -1.6,
+      "change_1d": 1.9,
+      "change_5d": 2.74,
       "high_52w": 132.26,
       "low_52w": 107.515,
-      "ytd": 14.72,
+      "ytd": 16.9,
       "currency": "EUR"
     },
     {
       "ticker": "QQQ",
       "name": "QQQ \u2013 Nasdaq 100",
-      "price": 667.39,
+      "price": 677.9,
       "ath": 759.66,
       "ath_date": "2026-10-06",
-      "drawdown_pct": -12.15,
-      "change_1d": 4.45,
-      "change_5d": 5.5,
+      "drawdown_pct": -10.76,
+      "change_1d": 1.57,
+      "change_5d": 5.83,
       "high_52w": 759.66,
       "low_52w": 557.0867,
-      "ytd": 9.22,
+      "ytd": 10.94,
       "currency": "USD"
     }
   ],
@@ -968,6 +968,11 @@
         "date": "2026-12-17",
         "price": 166.46,
         "drawdown": -4.09
+      },
+      {
+        "date": "2026-12-18",
+        "price": 169.28,
+        "drawdown": -2.47
       }
     ],
     "SPY": [
@@ -1865,6 +1870,11 @@
         "date": "2026-12-17",
         "price": 719.05,
         "drawdown": -7.71
+      },
+      {
+        "date": "2026-12-18",
+        "price": 727.39,
+        "drawdown": -6.64
       }
     ],
     "CSPX.L": [
@@ -2757,6 +2767,11 @@
         "date": "2026-12-17",
         "price": 774.32,
         "drawdown": -8.47
+      },
+      {
+        "date": "2026-12-18",
+        "price": 789.23,
+        "drawdown": -6.7
       }
     ],
     "IWDA.AS": [
@@ -3654,6 +3669,11 @@
         "date": "2026-12-17",
         "price": 127.72,
         "drawdown": -3.43
+      },
+      {
+        "date": "2026-12-18",
+        "price": 130.15,
+        "drawdown": -1.6
       }
     ],
     "QQQ": [
@@ -4551,6 +4571,11 @@
         "date": "2026-12-17",
         "price": 667.39,
         "drawdown": -12.15
+      },
+      {
+        "date": "2026-12-18",
+        "price": 677.9,
+        "drawdown": -10.76
       }
     ]
   },
